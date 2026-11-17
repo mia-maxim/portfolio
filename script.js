@@ -1,0 +1,1 @@
+const intro=document.querySelector('.intro');if(intro){const close=()=>{intro.classList.add('dismissed');sessionStorage.setItem('miaIntroSeen','1')};document.querySelector('.skip')?.addEventListener('click',close);if(sessionStorage.getItem('miaIntroSeen')==='1'||window.matchMedia('(prefers-reduced-motion: reduce)').matches){close()}else{setTimeout(close,4800)}}
