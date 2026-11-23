@@ -1,26 +1,25 @@
-# Mia Maxim — The Director's Cut
+# Mia Maxim — The Director's Cut (Redesigned)
 
-A static media-production portfolio ready for GitHub Pages.
+A static HTML/CSS/JavaScript portfolio ready for GitHub Pages.
 
-## Publish
-1. Unzip the package. Keep `index.html`, `style.css`, `script.js`, the three project HTML files, and the entire `assets` folder together at the repository root.
-2. Create a public GitHub repository and upload all those files and the `assets` folder (or use GitHub Desktop for the folder).
-3. In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save.
-4. Wait for GitHub Pages to publish the site and use the URL shown in Pages settings.
+## Preview
+Unzip the package and open `index.html` in a browser. Keep the `assets` folder alongside the HTML files.
 
-## Edit
-- `index.html` controls the homepage, introduction, About section, and contact links.
-- `sugar-shockers.html`, `dracula.html`, and `the-cafe.html` are the three project pages.
-- `style.css` controls the colors, typography, and responsive design.
-- `script.js` controls the intro. It automatically closes after about five seconds, includes Skip Intro, and respects reduced-motion settings. Returning visitors skip it during the same browser session.
-- `assets/` contains compressed copies of your uploaded media and photographs. Keep this folder intact.
+## Publish to your existing GitHub Pages site
+1. Open your `portfolio` repository on GitHub (username: `mia-maxim`).
+2. Upload the contents of this ZIP into the **repository root**, replacing the old `index.html`, `style.css`, `script.js`, and three project pages. Preserve the `assets/` folder.
+3. Commit the changes to your publishing branch (usually `main`).
+4. Your site should update at https://mia-maxim.github.io/portfolio/ after GitHub Pages deploys.
 
-## Before publishing
-- Read the project descriptions and reflections. They preserve your original phrasing, including informal grammar, so revise them yourself if you'd like a more polished employer-facing presentation.
-- Add a résumé link or download when ready. A résumé is a common Seminar portfolio expectation.
-- Check that you have permission to publicly share the audio dialogue, music, sound effects, and footage, including the pre-recorded material provided for assignments and anyone identifiable in the video.
-- If you want a real cinematic city photograph or short video in the opening instead of the current original CSS skyline, use properly licensed imagery and update the `.intro` background in `style.css`.
-- The opening does not use Green Day's copyrighted music.
-- Verify contact details and LinkedIn before publishing.
+## Editing
+- Colors: the five `--` variables at the start of `style.css`.
+- Homepage bio and project previews: `index.html`.
+- Project writeups: `sugar-shockers.html`, `dracula.html`, `the-cafe.html`.
+- Intro timing: `style.css`, `.intro` animation duration and delay.
+- Opening credits are typographic and graphic, not a fake city image.
+- Media files live in `assets/`. Do not rename without updating the page links.
 
-All local media paths are relative for GitHub Pages compatibility. The site uses an optional Google Fonts stylesheet; if offline, it falls back to local serif and sans-serif fonts.
+## Notes
+- The project copy has been lightly proofread based on the student's own descriptions. Review and approve the wording before publishing.
+- Verify permissions to publish project recordings, music, footage, and photos.
+- A résumé and additional projects can be added later.
